@@ -1,0 +1,64 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode & SwiftPM
+DerivedData/
+build/
+.build/
+.swiftpm/
+*.xcuserdata/
+xcuserdata/
+OpenRally.xcodeproj/xcuserdata/
+OpenRally.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+*.xcresult
+Timeline/
+
+# CoreML & ML model weights / datasets (generated locally via ml/convert_wasb.py)
+*.mlpackage/
+*.mlmodelc/
+*.mlmodel
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+datasets/
+artifacts/
+
+# Raw match videos & local captures
+*.mov
+*.mp4
+*.m4v
+
+# Python / uv / ruff
+.venv/
+ml/.venv/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+dist/
+
+# Local environment & editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.swp
+*.swo

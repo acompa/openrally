@@ -1,0 +1,706 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01CA80BE48A36266C4312622 /* OpenRallyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 515F7B82DFDDA1FFB4CD6A0B /* OpenRallyCore */; };
+		2E5139BC2360B73B3EF6CD7E /* MatchRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DA0E9268BB33DFBBC63F7A4 /* MatchRepository.swift */; };
+		34161B87C4D2DF5413BED63E /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634204411CE98494C4EDE8CC /* AppState.swift */; };
+		382318BE27FFEA8C455D152E /* MatchSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 089A9FEE6DBA34C78EE5DB98 /* MatchSetupView.swift */; };
+		4135129A9C6E38905F8276BD /* VideoSlicingExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5711D7FB82202AA92812BE38 /* VideoSlicingExporter.swift */; };
+		471E76EB02F6F6CC8949F3FF /* CoreMLWASBTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2908A5053D9CF7A57492AF00 /* CoreMLWASBTracker.swift */; };
+		4A0D5F31319CC7820F2218E4 /* OpenRallyBrandViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9AFDD92650214D51FB55D19 /* OpenRallyBrandViews.swift */; };
+		4C974A554FC1D365439EE27B /* MatchReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF49809B6943D315D1B9A8E8 /* MatchReviewView.swift */; };
+		4EDF1242BC2547DD59D11C3B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92F9C259E34B88F7946BB6D9 /* SettingsView.swift */; };
+		5538575B66C20755D36480F5 /* OpenRallyiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5731BD6A6100A313D01056 /* OpenRallyiOSApp.swift */; };
+		57B11A3F4913B025F8826BD7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 59384355BBEA6BFA15C332C9 /* Assets.xcassets */; };
+		66DF6EB0DD8B76F3ED0C4F27 /* SegmentedVideoRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 511DFE4E67C8D5DA0A9C8171 /* SegmentedVideoRecorder.swift */; };
+		6A496EBF63C77F80D1497D5B /* OpenRallyWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 01CAC0A510738ADE375A0648 /* OpenRallyWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7A14DF08655106D5D042F372 /* SyntheticTennisClipGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C92AC86AEEE13BE0BBF8A5CD /* SyntheticTennisClipGenerator.swift */; };
+		8DE1533E3E7E754FCEAEFC07 /* PhotosAlbumExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B941003FEC90D592118CD83 /* PhotosAlbumExporter.swift */; };
+		98531D654452D3AD6C35C93D /* PhoneWatchSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB7AD21407ADE9B2C73FE9E0 /* PhoneWatchSessionManager.swift */; };
+		98A105664C416F7E89A2FA9E /* SyncStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 781206EBBA3A2363D7EB4A49 /* SyncStatusView.swift */; };
+		A6EC957A3A020BC99C6BD16A /* OpenRallyCore in Frameworks */ = {isa = PBXBuildFile; productRef = D2F69DD386959EDA55F36ED7 /* OpenRallyCore */; };
+		A840CCA238E284E72C98B85A /* RecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B3AADC9C39B9CFA74088BDE /* RecordView.swift */; };
+		B66977DB4F043162C2A0718A /* OpenRallyTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D6F9342C1205F9BA6A6D846 /* OpenRallyTheme.swift */; };
+		C5ECA2C49E644231C4CEF358 /* MatchProcessingPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02AD5C3A0430E1497317537C /* MatchProcessingPipeline.swift */; };
+		C6C2C945E7BF45173AC314B8 /* OpenRallyWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA913A9C8FC98D66446A2B7B /* OpenRallyWatchApp.swift */; };
+		CE1865D951BEFFFDB739FD0D /* WatchSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6173F84D0DEEC780B87765D3 /* WatchSessionManager.swift */; };
+		D8EBA75E15371A24CB0E1278 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7310CE7A9512BDC173864C6 /* MainTabView.swift */; };
+		E49B1EB1348B49DDB30E1B81 /* WatchTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AC0D8D5656F0F4C3E17A5AE /* WatchTheme.swift */; };
+		F696DDBFE44861CE6A120AE4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 526D5BE1F226472F4AF90DB0 /* Assets.xcassets */; };
+		F705C7250003BB94469BFE85 /* MatchesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9E538D41D584BF431B254C2 /* MatchesListView.swift */; };
+		FF3C32C008C7033AC02CF028 /* ScoringView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A350A48D012AD29F7BFF6CD /* ScoringView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5FEB4EB30486B367505EA8AA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9559FA20AA93F40E7CC4B79F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C8BB1515E10E794C2E40730B;
+			remoteInfo = OpenRallyWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BFA61FB89F38FEF19057192B /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				6A496EBF63C77F80D1497D5B /* OpenRallyWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01CAC0A510738ADE375A0648 /* OpenRallyWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenRallyWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		02AD5C3A0430E1497317537C /* MatchProcessingPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchProcessingPipeline.swift; sourceTree = "<group>"; };
+		089A9FEE6DBA34C78EE5DB98 /* MatchSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchSetupView.swift; sourceTree = "<group>"; };
+		0B3AADC9C39B9CFA74088BDE /* RecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordView.swift; sourceTree = "<group>"; };
+		233100E1BEDF13FED3C5D26D /* OpenRallyCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = OpenRallyCore; path = Packages/OpenRallyCore; sourceTree = SOURCE_ROOT; };
+		2908A5053D9CF7A57492AF00 /* CoreMLWASBTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreMLWASBTracker.swift; sourceTree = "<group>"; };
+		2B0D122656C880D6DD301699 /* OpenRallyiOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OpenRallyiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		511DFE4E67C8D5DA0A9C8171 /* SegmentedVideoRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentedVideoRecorder.swift; sourceTree = "<group>"; };
+		526D5BE1F226472F4AF90DB0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5711D7FB82202AA92812BE38 /* VideoSlicingExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoSlicingExporter.swift; sourceTree = "<group>"; };
+		59384355BBEA6BFA15C332C9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5AC0D8D5656F0F4C3E17A5AE /* WatchTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchTheme.swift; sourceTree = "<group>"; };
+		6173F84D0DEEC780B87765D3 /* WatchSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSessionManager.swift; sourceTree = "<group>"; };
+		634204411CE98494C4EDE8CC /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		781206EBBA3A2363D7EB4A49 /* SyncStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncStatusView.swift; sourceTree = "<group>"; };
+		7A350A48D012AD29F7BFF6CD /* ScoringView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoringView.swift; sourceTree = "<group>"; };
+		7B941003FEC90D592118CD83 /* PhotosAlbumExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotosAlbumExporter.swift; sourceTree = "<group>"; };
+		7DA0E9268BB33DFBBC63F7A4 /* MatchRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchRepository.swift; sourceTree = "<group>"; };
+		92F9C259E34B88F7946BB6D9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		9D6F9342C1205F9BA6A6D846 /* OpenRallyTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenRallyTheme.swift; sourceTree = "<group>"; };
+		BB7AD21407ADE9B2C73FE9E0 /* PhoneWatchSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneWatchSessionManager.swift; sourceTree = "<group>"; };
+		C92AC86AEEE13BE0BBF8A5CD /* SyntheticTennisClipGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyntheticTennisClipGenerator.swift; sourceTree = "<group>"; };
+		CA5731BD6A6100A313D01056 /* OpenRallyiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenRallyiOSApp.swift; sourceTree = "<group>"; };
+		D9AFDD92650214D51FB55D19 /* OpenRallyBrandViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenRallyBrandViews.swift; sourceTree = "<group>"; };
+		EF49809B6943D315D1B9A8E8 /* MatchReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchReviewView.swift; sourceTree = "<group>"; };
+		F7310CE7A9512BDC173864C6 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		F9E538D41D584BF431B254C2 /* MatchesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesListView.swift; sourceTree = "<group>"; };
+		FA913A9C8FC98D66446A2B7B /* OpenRallyWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenRallyWatchApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		59772A3E33EE5A330EB8315E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6EC957A3A020BC99C6BD16A /* OpenRallyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91F692B00A31870E56B3C636 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01CA80BE48A36266C4312622 /* OpenRallyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		08C84BD420C8B53C2C9B9F91 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2B0D122656C880D6DD301699 /* OpenRallyiOS.app */,
+				01CAC0A510738ADE375A0648 /* OpenRallyWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		137F9F9900CD3237894D2AD9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				634204411CE98494C4EDE8CC /* AppState.swift */,
+				CA5731BD6A6100A313D01056 /* OpenRallyiOSApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2346293A788C2087326F80D6 /* Processing */ = {
+			isa = PBXGroup;
+			children = (
+				2908A5053D9CF7A57492AF00 /* CoreMLWASBTracker.swift */,
+				02AD5C3A0430E1497317537C /* MatchProcessingPipeline.swift */,
+				5711D7FB82202AA92812BE38 /* VideoSlicingExporter.swift */,
+			);
+			path = Processing;
+			sourceTree = "<group>";
+		};
+		33790E85B6AF630547FDC1BC /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				7DA0E9268BB33DFBBC63F7A4 /* MatchRepository.swift */,
+				7B941003FEC90D592118CD83 /* PhotosAlbumExporter.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		36F63DDF12664290A6488788 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F7310CE7A9512BDC173864C6 /* MainTabView.swift */,
+				F9E538D41D584BF431B254C2 /* MatchesListView.swift */,
+				EF49809B6943D315D1B9A8E8 /* MatchReviewView.swift */,
+				0B3AADC9C39B9CFA74088BDE /* RecordView.swift */,
+				92F9C259E34B88F7946BB6D9 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		40AE47F32AB0F8393AD8B730 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				526D5BE1F226472F4AF90DB0 /* Assets.xcassets */,
+			);
+			name = Resources;
+			path = Apps/OpenRallyWatch/Resources;
+			sourceTree = "<group>";
+		};
+		67C58EC8A1B76184CD359A17 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				137F9F9900CD3237894D2AD9 /* App */,
+				7168B23A9866B33BE2147007 /* Capture */,
+				FF72E1C53CE6567ECFF7E01D /* DesignSystem */,
+				2346293A788C2087326F80D6 /* Processing */,
+				33790E85B6AF630547FDC1BC /* Storage */,
+				36F63DDF12664290A6488788 /* Views */,
+				8D5941867F3BD78045368BC1 /* WatchBridge */,
+			);
+			name = Sources;
+			path = Apps/OpenRallyiOS/Sources;
+			sourceTree = "<group>";
+		};
+		693360F8BC0B395CD74D5CB5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				089A9FEE6DBA34C78EE5DB98 /* MatchSetupView.swift */,
+				7A350A48D012AD29F7BFF6CD /* ScoringView.swift */,
+				781206EBBA3A2363D7EB4A49 /* SyncStatusView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7168B23A9866B33BE2147007 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				511DFE4E67C8D5DA0A9C8171 /* SegmentedVideoRecorder.swift */,
+				C92AC86AEEE13BE0BBF8A5CD /* SyntheticTennisClipGenerator.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		8D5941867F3BD78045368BC1 /* WatchBridge */ = {
+			isa = PBXGroup;
+			children = (
+				BB7AD21407ADE9B2C73FE9E0 /* PhoneWatchSessionManager.swift */,
+			);
+			path = WatchBridge;
+			sourceTree = "<group>";
+		};
+		BC61843395572D23E8A0742B /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				6173F84D0DEEC780B87765D3 /* WatchSessionManager.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+		C5FBA0B90ED3594906840E8C /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				D23C3E308415648A2F5EF895 /* App */,
+				F9B57EFB246B3198C2D3B032 /* DesignSystem */,
+				BC61843395572D23E8A0742B /* Sync */,
+				693360F8BC0B395CD74D5CB5 /* Views */,
+			);
+			name = Sources;
+			path = Apps/OpenRallyWatch/Sources;
+			sourceTree = "<group>";
+		};
+		D23C3E308415648A2F5EF895 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FA913A9C8FC98D66446A2B7B /* OpenRallyWatchApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E0AFA39861C078426D3CA09D = {
+			isa = PBXGroup;
+			children = (
+				EFE872D992A116DC78E57867 /* Packages */,
+				F0A75F9344BA18ECF48FF76E /* Resources */,
+				40AE47F32AB0F8393AD8B730 /* Resources */,
+				67C58EC8A1B76184CD359A17 /* Sources */,
+				C5FBA0B90ED3594906840E8C /* Sources */,
+				08C84BD420C8B53C2C9B9F91 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EFE872D992A116DC78E57867 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				233100E1BEDF13FED3C5D26D /* OpenRallyCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		F0A75F9344BA18ECF48FF76E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				59384355BBEA6BFA15C332C9 /* Assets.xcassets */,
+			);
+			name = Resources;
+			path = Apps/OpenRallyiOS/Resources;
+			sourceTree = "<group>";
+		};
+		F9B57EFB246B3198C2D3B032 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				5AC0D8D5656F0F4C3E17A5AE /* WatchTheme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		FF72E1C53CE6567ECFF7E01D /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				D9AFDD92650214D51FB55D19 /* OpenRallyBrandViews.swift */,
+				9D6F9342C1205F9BA6A6D846 /* OpenRallyTheme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		45B7A3FD1660F3AB8B52BC67 /* OpenRallyiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4F2F956A72D6FFA3F1F4D5A2 /* Build configuration list for PBXNativeTarget "OpenRallyiOS" */;
+			buildPhases = (
+				D4D7A755B1551E787FF15E76 /* Sources */,
+				67920C26FA83039A09AA3BBC /* Resources */,
+				91F692B00A31870E56B3C636 /* Frameworks */,
+				BFA61FB89F38FEF19057192B /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				386F06A5EF657A4F1389133E /* PBXTargetDependency */,
+			);
+			name = OpenRallyiOS;
+			packageProductDependencies = (
+				515F7B82DFDDA1FFB4CD6A0B /* OpenRallyCore */,
+			);
+			productName = OpenRallyiOS;
+			productReference = 2B0D122656C880D6DD301699 /* OpenRallyiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C8BB1515E10E794C2E40730B /* OpenRallyWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1220DE0266E02BD81478F3FA /* Build configuration list for PBXNativeTarget "OpenRallyWatch" */;
+			buildPhases = (
+				1104459E2C32B19AD35C016C /* Sources */,
+				F043F401BFB45EE0FF1D4A8A /* Resources */,
+				59772A3E33EE5A330EB8315E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenRallyWatch;
+			packageProductDependencies = (
+				D2F69DD386959EDA55F36ED7 /* OpenRallyCore */,
+			);
+			productName = OpenRallyWatch;
+			productReference = 01CAC0A510738ADE375A0648 /* OpenRallyWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9559FA20AA93F40E7CC4B79F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 91FFAF9A411439F179261394 /* Build configuration list for PBXProject "OpenRally" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E0AFA39861C078426D3CA09D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				497BDB65592703FAA788B70B /* XCLocalSwiftPackageReference "Packages/OpenRallyCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C8BB1515E10E794C2E40730B /* OpenRallyWatch */,
+				45B7A3FD1660F3AB8B52BC67 /* OpenRallyiOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		67920C26FA83039A09AA3BBC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57B11A3F4913B025F8826BD7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F043F401BFB45EE0FF1D4A8A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F696DDBFE44861CE6A120AE4 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1104459E2C32B19AD35C016C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				382318BE27FFEA8C455D152E /* MatchSetupView.swift in Sources */,
+				C6C2C945E7BF45173AC314B8 /* OpenRallyWatchApp.swift in Sources */,
+				FF3C32C008C7033AC02CF028 /* ScoringView.swift in Sources */,
+				98A105664C416F7E89A2FA9E /* SyncStatusView.swift in Sources */,
+				CE1865D951BEFFFDB739FD0D /* WatchSessionManager.swift in Sources */,
+				E49B1EB1348B49DDB30E1B81 /* WatchTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4D7A755B1551E787FF15E76 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34161B87C4D2DF5413BED63E /* AppState.swift in Sources */,
+				471E76EB02F6F6CC8949F3FF /* CoreMLWASBTracker.swift in Sources */,
+				D8EBA75E15371A24CB0E1278 /* MainTabView.swift in Sources */,
+				C5ECA2C49E644231C4CEF358 /* MatchProcessingPipeline.swift in Sources */,
+				2E5139BC2360B73B3EF6CD7E /* MatchRepository.swift in Sources */,
+				4C974A554FC1D365439EE27B /* MatchReviewView.swift in Sources */,
+				F705C7250003BB94469BFE85 /* MatchesListView.swift in Sources */,
+				4A0D5F31319CC7820F2218E4 /* OpenRallyBrandViews.swift in Sources */,
+				B66977DB4F043162C2A0718A /* OpenRallyTheme.swift in Sources */,
+				5538575B66C20755D36480F5 /* OpenRallyiOSApp.swift in Sources */,
+				98531D654452D3AD6C35C93D /* PhoneWatchSessionManager.swift in Sources */,
+				8DE1533E3E7E754FCEAEFC07 /* PhotosAlbumExporter.swift in Sources */,
+				A840CCA238E284E72C98B85A /* RecordView.swift in Sources */,
+				66DF6EB0DD8B76F3ED0C4F27 /* SegmentedVideoRecorder.swift in Sources */,
+				4EDF1242BC2547DD59D11C3B /* SettingsView.swift in Sources */,
+				7A14DF08655106D5D042F372 /* SyntheticTennisClipGenerator.swift in Sources */,
+				4135129A9C6E38905F8276BD /* VideoSlicingExporter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		386F06A5EF657A4F1389133E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C8BB1515E10E794C2E40730B /* OpenRallyWatch */;
+			targetProxy = 5FEB4EB30486B367505EA8AA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		22E78BE588A0E207E0FFA19B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		2B509BF402581498F4CB0E93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = OpenRally;
+				INFOPLIST_KEY_NSCameraUsageDescription = "OpenRally records your tennis matches for on-device ball tracking and rally slicing.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "OpenRally captures court audio to detect racket hits for automatic dead-time removal.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "OpenRally saves raw match recordings and sliced rally highlights to your OpenRally album.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "OpenRally saves raw match recordings and sliced rally highlights to your OpenRally album.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.openrally.app;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5F052CA76CE8CF63B65827E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = OpenRally;
+				INFOPLIST_KEY_NSCameraUsageDescription = "OpenRally records your tennis matches for on-device ball tracking and rally slicing.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "OpenRally captures court audio to detect racket hits for automatic dead-time removal.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "OpenRally saves raw match recordings and sliced rally highlights to your OpenRally album.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "OpenRally saves raw match recordings and sliced rally highlights to your OpenRally album.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.openrally.app;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8ADE76DDB180B0E65203453B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		D78C94CFE632F763B0ED9BA0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = OpenRally;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.openrally.app;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.openrally.app.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		FB26D8EA33C7FF566BAB695A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = OpenRally;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.openrally.app;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.openrally.app.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1220DE0266E02BD81478F3FA /* Build configuration list for PBXNativeTarget "OpenRallyWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FB26D8EA33C7FF566BAB695A /* Debug */,
+				D78C94CFE632F763B0ED9BA0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4F2F956A72D6FFA3F1F4D5A2 /* Build configuration list for PBXNativeTarget "OpenRallyiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B509BF402581498F4CB0E93 /* Debug */,
+				5F052CA76CE8CF63B65827E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		91FFAF9A411439F179261394 /* Build configuration list for PBXProject "OpenRally" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22E78BE588A0E207E0FFA19B /* Debug */,
+				8ADE76DDB180B0E65203453B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		497BDB65592703FAA788B70B /* XCLocalSwiftPackageReference "Packages/OpenRallyCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/OpenRallyCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		515F7B82DFDDA1FFB4CD6A0B /* OpenRallyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenRallyCore;
+		};
+		D2F69DD386959EDA55F36ED7 /* OpenRallyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenRallyCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9559FA20AA93F40E7CC4B79F /* Project object */;
+}

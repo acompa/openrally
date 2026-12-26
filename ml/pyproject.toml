@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openrally-ml"
+version = "0.1.0"
+description = "CoreML conversion and ablation evaluation toolkit for OpenRally"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1.7",
+    "numpy>=1.26.0",
+    "pydantic>=2.7.0",
+]
+
+[project.optional-dependencies]
+convert = [
+    "coremltools>=8.0",
+    "torch>=2.2.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[project.scripts]
+openrally-convert-wasb = "convert_wasb:main"
+openrally-ablation-eval = "ablation_eval:main"
+
+[tool.setuptools]
+py-modules = ["convert_wasb", "ablation_eval"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

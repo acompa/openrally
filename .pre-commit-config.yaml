@@ -1,0 +1,83 @@
+default_install_hook_types:
+  - pre-commit
+  - commit-msg
+
+repos:
+  - repo: local
+    hooks:
+      - id: swift-core-tests
+        name: Run OpenRallyCore Swift tests
+        entry: scripts/check_swift_tests.sh
+        language: script
+        files: ^Packages/OpenRallyCore/
+        pass_filenames: false
+
+      - id: xcodegen-validate
+        name: Validate project.yml and XcodeGen sync
+        entry: scripts/check_xcodegen.sh
+        language: script
+        files: ^(project\.yml|Apps/|OpenRally\.xcodeproj/)
+        pass_filenames: false
+
+      - id: ios-watch-compile
+        name: Build OpenRallyiOS and OpenRallyWatch for Simulator
+        entry: scripts/check_ios_watch_build.sh
+        language: script
+        files: ^(project\.yml|Apps/|Packages/OpenRallyCore/)
+        pass_filenames: false
+
+      - id: ruff-check
+        name: Lint and syntax-check ml/ Python files
+        entry: >-
+          bash -c '
+          set -euo pipefail;
+          python3 -m py_compile "$@";
+          if [ -x ml/.venv/bin/ruff ]; then
+            ml/.venv/bin/ruff check "$@";
+          elif command -v ruff >/dev/null 2>&1; then
+            ruff check "$@";
+          elif command -v uvx >/dev/null 2>&1 && uvx --offline ruff --version >/dev/null 2>&1; then
+            uvx --offline ruff check "$@";
+          elif command -v uvx >/dev/null 2>&1; then
+            uvx ruff check "$@" || echo "Warning: uvx ruff check unavailable offline; py_compile passed." >&2;
+          else
+            echo "Note: ruff not installed; py_compile passed." >&2;
+          fi
+          ' --
+        language: system
+        files: ^ml/.*\.py$
+        types: [python]
+
+      - id: ruff-format
+        name: Check ml/ Python formatting with ruff
+        entry: >-
+          bash -c '
+          set -euo pipefail;
+          if [ -x ml/.venv/bin/ruff ]; then
+            ml/.venv/bin/ruff format --check "$@";
+          elif command -v ruff >/dev/null 2>&1; then
+            ruff format --check "$@";
+          elif command -v uvx >/dev/null 2>&1 && uvx --offline ruff --version >/dev/null 2>&1; then
+            uvx --offline ruff format --check "$@";
+          elif command -v uvx >/dev/null 2>&1; then
+            uvx ruff format --check "$@" || echo "Warning: uvx ruff format unavailable offline; skipped." >&2;
+          else
+            echo "Note: ruff not installed; format check skipped." >&2;
+          fi
+          ' --
+        language: system
+        files: ^ml/.*\.py$
+        types: [python]
+
+      - id: markdown-link-check
+        name: Check local Markdown links
+        entry: scripts/check_markdown_links.sh
+        language: script
+        files: ^(README\.md|AGENTS\.md|docs/.*\.md|ml/README\.md)$
+        types: [markdown]
+
+      - id: docs-audit-commit-msg
+        name: Require Docs-Audit trailer in commit message
+        entry: scripts/check_doc_audit_commit_msg.sh
+        language: script
+        stages: [commit-msg]
